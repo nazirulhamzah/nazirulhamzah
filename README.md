@@ -16,7 +16,7 @@
 
 Cybersecurity professional with **5+ years** of experience.
 
-- 📍 Based in **Haarlem**, Netherlands(no sponsorship required)
+- 📍 Based in **Haarlem**, Netherlands (no sponsorship required)
 - 🎓 B.Sc. in Computer Science (Computer Security and Forensics), Taylor's University
 
 ---
