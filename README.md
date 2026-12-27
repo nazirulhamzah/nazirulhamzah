@@ -1,6 +1,7 @@
-## 🙋🏻‍♀️ Introducing Myself
+## 🙋🏻‍♂️ Introducing Myself
 
 <img width="2000" height="600" alt="LinkedIn banner 2000 x 600 (1)" src="https://github.com/user-attachments/assets/4e5026b0-782d-482e-83c6-5f8cf3ad346c" />
+
 
 Hello, I'm Naz! A cybersecurity professional with 5 years of experience in consulting, vulnerability management and application security.
 
