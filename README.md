@@ -1,8 +1,8 @@
 ## 🙋🏻‍♀️ Introducing Myself
 
-<img width="2000" height="600" alt="1" src="https://github.com/user-attachments/assets/d192f5c2-d93d-4c72-8de0-b21c4c19f792" />
+<img width="2000" height="600" alt="LinkedIn banner 2000 x 600 (1)" src="https://github.com/user-attachments/assets/4e5026b0-782d-482e-83c6-5f8cf3ad346c" />
 
-Hello, I'm Naz! A cybersecurity professional with 5 years of experience in consulting and application security.
+Hello, I'm Naz! A cybersecurity professional with 5 years of experience in consulting, vulnerability management and application security.
 
 - 📍 Based in **Haarlem**, Netherlands
 - 🎓 B.Sc. in Computer Science (Computer Security and Forensics), Taylor's University
