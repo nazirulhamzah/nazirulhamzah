@@ -3,11 +3,11 @@
 <img width="2000" height="600" alt="LinkedIn banner 2000 x 600 (1)" src="https://github.com/user-attachments/assets/4e5026b0-782d-482e-83c6-5f8cf3ad346c" />
 
 <div>
+  
 Hello, I'm Naz! A cybersecurity professional with 5 years of experience in consulting, vulnerability management and application security.
 
 - 📍 Based in **Haarlem**, Netherlands
 - 🎓 B.Sc. in Computer Science (Computer Security and Forensics), Taylor's University
-  
 </div>
 
 <div>
@@ -15,24 +15,21 @@ Hello, I'm Naz! A cybersecurity professional with 5 years of experience in consu
 ### 📚 Projects
 
 Explore my projects in my [portfolio](https://github.com/nazirulhamzah/Portfolio-Guide/blob/main/README.md).
-
-  
 </div>
 
 <div>
-## Learning & Certifications
+  
+### 👨🏻‍💻 Learning & Certifications
 
 - ISC2 CISSP (2023)
 - Google Cybersecurity Professional (Coursera)
 
 I'm always keen to learn new things, so additional certifications will be added as I continue to grow my skills.
-
-  
 </div>
 
 
 <div>
-
+  
 ### 🛠️ Tools
 
 - Network Security: Wireshark, Nmap, Snort
@@ -40,7 +37,6 @@ I'm always keen to learn new things, so additional certifications will be added 
 - Language: SQL, Python
 
 </div>
-
 
 ### 👋🏻 Connect with Me
 
