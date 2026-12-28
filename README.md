@@ -24,7 +24,7 @@ Explore my projects in my [portfolio](https://github.com/nazirulhamzah/Portfolio
 - ISC2 CISSP (2023)
 - Google Cybersecurity Professional (Coursera)
 
-I'm always keen to learn new things, so additional certifications will be added as I continue to grow my skills.
+I'm always keen to learn new things, so I'll add additional certifications/courses as I continue to grow my skills.
 </div>
 
 
